@@ -9,7 +9,7 @@
 ### 👋 About Me
 
 - 🎓 Graduate Student in Robotics @ NUS now
-- 🤖 Researching **LLM & Robotics**
+- 🤖 Researching **RUA Agentic RL&RSI**
   
 
 > *"GOD Bless Me!"*
